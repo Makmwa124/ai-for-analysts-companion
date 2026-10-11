@@ -1,0 +1,88 @@
+response_id,survey_date,rating,comment
+S001,2026-06-09,3,Love the boots but they took 10 days to get here
+S002,2026-06-03,3,"Return label never came, my email is j.citizen@example.com"
+S003,2026-06-29,1,Would be good to have a pickup option from the warehouse
+S004,2026-06-07,2,Can't find the size chart on the product pages in the app
+S005,2026-06-14,2,"Price matched a competitor without any fuss, appreciated"
+S006,2026-06-07,3,Too expensive
+S007,2026-06-30,2,Refund still not received
+S008,2026-06-05,4,"Love the Trailhead pack, best I've owned"
+S009,2026-06-16,1,"Tent is great, delivery was late and the box was damaged"
+S010,2026-06-29,2,"Box arrived crushed, tent was fine luckily"
+S011,2026-06-16,2,"Happy overall, return refund was slow though"
+S012,2026-06-27,1,The cook pot handle gets far too hot
+S013,2026-06-27,5,"Easy to order, good quality, no complaints"
+S014,2026-06-24,2,"Base layer is cut very slim, ordered an L and it fits like an M"
+S015,2026-06-23,4,Order said dispatched for four days before anything moved
+S016,2026-06-18,2,The person on the phone sorted my exchange in five minutes
+S017,2026-06-18,3,Still waiting on the second half of my order
+S018,2026-06-25,3,Good prices but the app crashed at checkout
+S019,2026-06-13,3,Women's sizes would be really useful for the base layers
+S020,2026-06-29,1,Emailed about a return three times and heard nothing
+S021,2026-06-27,5,"Arrived on time, very happy"
+S022,2026-06-12,5,nothing to add
+S023,2026-06-13,2,"Trail runners are narrow, not great for wide feet"
+S024,2026-06-22,5,Please stock more kids' gear
+S025,2026-06-28,4,Self-inflating mat slowly goes flat overnight
+S026,2026-06-03,1,The size chart for the jacket is way off
+S027,2026-06-03,3,Bit expensive compared to the big chain stores
+S028,2026-06-08,2,"Fast delivery, but the mat has a slow leak"
+S029,2026-06-13,3,"Couldn't use Afterpay in the app, only on the website"
+S030,2026-06-05,3,jacket too tight
+S031,2026-06-16,1,Discount code didn't work at checkout
+S032,2026-06-17,3,Sizing guide says true to size but they are tight
+S033,2026-06-29,4,Trekking pole lock slips under load
+S034,2026-06-23,4,Boots run small
+S035,2026-06-08,4,Would love a loyalty program that actually gives points on sale items
+S036,2026-06-24,1,Customer service were lovely but the jacket still doesn't fit
+S037,2026-06-25,5,"Fantastic local business, keep it up"
+S038,2026-06-21,4,Delivery took forever
+S039,2026-06-21,4,Really happy with the merino top
+S040,2026-06-10,5,"Great gear, will be back"
+S041,2026-06-22,3,Zip on the pack broke on the second trip
+S042,2026-06-05,3,Late delivery again
+S043,2026-06-19,5,"Tent survived a week in the Flinders, brilliant"
+S044,2026-06-28,2,app is buggy
+S045,2026-06-30,2,"Cheaper on the marketplace than on your own site, which is odd"
+S046,2026-06-09,1,Couldn't work out the sizes from the website so I guessed and got it wrong
+S047,2026-06-10,5,"Priya in your customer team was brilliant, sorted my exchange"
+S048,2026-06-19,3,Shipping cost more than the head torch
+S049,2026-06-12,2,zip broke
+S050,2026-06-22,2,"Live chat bot was useless, couldn't get to a human"
+S051,2026-06-07,2,Order history page is blank in the app
+S052,2026-06-06,3,Sleeves on the shell jacket are too short for tall people
+S053,2026-06-02,5,
+S054,2026-06-15,2,Checkout crashed twice before the order went through
+S055,2026-06-07,1,Shipping to Darwin took almost three weeks
+S056,2026-06-09,5,Top quality gear
+S057,2026-06-28,4,App keeps logging me out
+S058,2026-06-25,3,Good gear but the prices have crept up a lot this year
+S059,2026-06-26,2,Would buy more if there were bundle deals on camping kits
+S060,2026-06-18,2,Search for 'tent' shows socks first
+S061,2026-06-04,3,Nobody answered my question about warranty
+S062,2026-06-23,2,Express shipping wasn't express at all
+S063,2026-06-19,2,"Price was fine, quality not so much, zip broke"
+S064,2026-06-28,4,"Everything arrived as described, very happy"
+S065,2026-06-15,2,Parcel turned up a week later than the estimate
+S066,2026-06-06,4,Are you hiring?
+S067,2026-06-18,3,"Great pack, shame the hip belt buckle cracked within a week"
+S068,2026-06-14,4,Courier left the box out in the rain at my front gate
+S069,2026-06-20,1,"Website was easy, the boots are just too narrow"
+S070,2026-06-12,4,Seams on the jacket started leaking on the first rainy walk
+S071,2026-06-10,1,Water filter bottle leaks from the lid
+S072,2026-06-04,3,Had to exchange twice to get the right size of hiking boot
+S073,2026-06-29,3,Staff gave me great advice on which sleeping bag to get
+S074,2026-06-23,1,Filters on the website don't work on mobile
+S075,2026-06-14,2,Head torch stopped working after a month
+S076,2026-06-08,3,Return refund took a month to come through
+S077,2026-06-19,5,great service
+S078,2026-06-13,3,"Boots run small, had to go up a full size"
+S079,2026-06-20,3,Was told the return label would be emailed but it never came
+S080,2026-06-03,2,"Call me on 0412 345 678 about my refund, nobody has replied"
+S081,2026-06-06,3,Sleeping bag is warm but the stuff sack ripped straight away
+S082,2026-06-23,1,Tent pole snapped in moderate wind
+S083,2026-06-02,1,"Took nine days to arrive, the tracking said Adelaide the whole time"
+S084,2026-06-21,2,The chat person was helpful but the discount still didn't apply
+S085,2026-06-13,3,Do you have a physical shop I can visit?
+S086,2026-06-01,2,Delivery was quick but they sent it to my old address even though I updated it
+S087,2026-06-23,4,Stitching on the pack strap came loose

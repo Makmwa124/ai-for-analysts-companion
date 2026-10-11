@@ -1,0 +1,43 @@
+Database: SQLite. Retail data for Saltbush Outfitters (AUD).
+
+orders(order_id INTEGER PK, order_ts TEXT 'YYYY-MM-DD HH:MM:SS',
+       customer_id TEXT, channel TEXT ['Web','App','Marketplace'],
+       status TEXT ['Completed','Cancelled'])
+order_items(order_id INTEGER, product_id TEXT, quantity INTEGER,
+            unit_price REAL, discount REAL 0-1)
+            -- one row per product per order
+products(product_id TEXT PK, product_name TEXT, category TEXT,
+         unit_cost REAL, list_price REAL)
+customers(customer_id TEXT PK, state TEXT, postcode INTEGER,
+          signup_date TEXT 'YYYY-MM-DD', loyalty_tier TEXT)
+returns(return_id TEXT PK, order_id INTEGER, product_id TEXT,
+        return_qty INTEGER, return_date TEXT, reason TEXT)
+        -- one row per returned product; an order can have
+        -- several returns
+
+Joins: order_items.order_id = orders.order_id;
+order_items.product_id = products.product_id;
+orders.customer_id = customers.customer_id;
+returns (order_id, product_id)
+  = order_items (order_id, product_id)
+
+Rules:
+- Revenue = quantity * unit_price * (1 - discount).
+- Exclude orders with status 'Cancelled' unless asked.
+- Return rate = units returned / units sold.
+
+SQL rules (add these to any context block):
+- Use only SQLite functions. (Change to your database and version.)
+- Filter dates and timestamps with half-open ranges:
+  >= start AND < the day after the end. Never BETWEEN on timestamps.
+- Use NOT EXISTS, not NOT IN, for anti-joins (NULLs break NOT IN).
+- Multiply by 1.0 (or 100.0) before dividing integers.
+- Aggregate one-to-many tables (such as returns) before joining them.
+- Conditions on the right-hand table of a LEFT JOIN go in the ON
+  clause, not the WHERE clause.
+- Use a window function (ROW_NUMBER or RANK) for top N per group,
+  and say how ties should be handled.
+- Match text values exactly as listed, including capitals.
+- Before giving the final query, check each join: could it match
+  more than one row on the right-hand side? If so, aggregate first.
+- List your assumptions after the query.

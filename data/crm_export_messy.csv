@@ -1,0 +1,413 @@
+customer_id,email,state,postcode,signup_date,loyalty_tier,lifetime_value
+C01083,ethan.evans1083@example.com,sa,5056,04/01/2025,Standard,593.70
+C00214,ryan.smith214@example.com,QLD,4070,08/11/2025,Standard,364.02
+C00705,noah.wang705@example.com,nsw,2075,26/12/2024,Standard,924.64
+C02030,mia.smith2030@example.com,QLD,4059,15/01/2024,Silver,$477.11
+C01810,grace.khan1810@example.com,nsw,2041,25/03/2026,Standard,$302.02
+C02016,william.taylor2016@example.com,sa,5011,01/08/2025,Silver,455.32
+C00233,jack.rossi233@example.com,ACT,2630,26/02/2024,Silver,102.09
+C01883,sam.nguyen1883@example.com,WA,6012,15/07/2023,Standard,142.72
+C02039,liam.young2039@example.com,South Australia,5047,10/09/2025,Silver,369.86
+C01566,charlotte.singh1566@example.com,WA,6045,14/10/2023,Silver,"$1,419.68"
+C00577,lucas.martin577@example.com,SA,5070,08/04/2024,Gold,$717.61
+C00420,william.russo420@example.com, SA,5041,29/07/2025,Standard,270.62
+C00433,kofi.mwangi433@example.com,NSW,2062,2026-05-12,Standard,$261.06
+C02248,oliver.smith2248@example.com,WA,6011,02/02/2026,Standard,$110.56
+C00010, zara.mwangi10@example.com ,SA,5080,14/04/2026,Standard,270.00
+C01178,lucas.nguyen1178@example.com,TAS,7068,27/04/2025,Standard,1378.82
+C02222,RYAN.MARTIN2222@EXAMPLE.COM,WA,6023,02/07/2023,Standard,160.28
+C01554,liam.russo1554@example.com,SA,5057,11/08/2025,Silver,$674.11
+C00122,wei.chen122@example.com,WA,6022,29/05/2024,Standard,287.25
+C00741,lucas.wang741@example.com, SA,5086,27/08/2024,Standard,432.32
+C01973,charlotte.martin1973@example.com,SA,5066,28/01/2025,Silver,722.99
+C02114,thomas.lee2114@example.com, SA,5049,31/05/2025,Standard,$476.71
+C02020,oliver.rossi2020@example.com,SA,5064,09/02/2026,Silver,$260.25
+C01852,ava.singh1852@example.com,QLD,4005,14/08/2025,Silver,333.89
+C00003,mia.singh3@example.com,sa,5047,09/02/2025,Standard,$611.14
+C00118,arjun.brown118@example.com,QLD,4007,2023-12-17,Standard,387.83
+C01547,wei.mwangi1547@example.com,SA,5026,30/10/2023,Standard,992.93
+C02301,ZARA.CLARKE2301@EXAMPLE.COM,NSW,2054,31/07/2023,Silver,1289.82
+C02154,amelia.brown2154@example.com,TAS,7039,29/06/2024,Standard,$877.77
+C01945,ava.young1945@example.com,sa,5008,07/05/2026,Standard,986.24
+C02115,mateo.walker2115@example.com,NSW,2026,14/06/2025,Gold,186.17
+C00877,priya.evans877@example.com,WA,6004,16/08/2024,Standard,328.11
+C00351,arjun.murphy351@example.com,South Australia,5079,06/07/2025,Standard,284.94
+C00987,mei.hughes987@example.com,WA,6044,23/01/2024,Standard,395.92
+C00238,sam.brown238@example.com,SA,5054,07/12/2024,Standard,455.14
+C01491,jack.harris1491@example.com,NSW,2073,13/03/2025,Silver,$128.53
+C02208,liam.young2208@example.com,SA,5009,21/08/2024,Standard,447.53
+C01795,william.rossi1795@example.com,ACT,2624,11/08/2023,Standard,147.67
+C00890,grace.russo890@example.com,SA,5074,03/10/2025,Standard,$277.18
+C01657,hannah.kelly1657@example.com,Victoria,3001,16/02/2026,Standard,$76.78
+C01402,noah.nguyen1402@example.com,WA,6023,19/11/2024,Standard,262.08
+C00340,arjun.singh340@example.com,nsw,2088,13/09/2024,Silver,789.25
+C00280,wei.walker280@example.com,WA,6089,04/04/2025,Standard,$553.67
+C00588,kofi.kelly588@example.com,Victoria,3034,04/02/2025,Standard,62.05
+C02132,arjun.murphy2132@example.com, SA,5086,20/02/2024,Silver,$419.67
+C00808,oliver.kelly808@example.com,SA,5083,11/03/2026,Standard,234.25
+C01443,oliver.smith1443@example.com,NSW,2021,24/11/2023,Standard,"$1,219.47"
+C01331,lucas.wang1331@example.com,QLD,4062,23/07/2025,Gold,$973.45
+C01958,ava.mwangi1958@example.com,QLD,4065,10/12/2025,Standard,$242.66
+C02161,wei.brown2161@example.com,Victoria,3032,29/04/2026,Gold,524.49
+C00370,sam.mwangi370@example.com,NSW,2049,18/04/2025,Silver,562.46
+C01376, lucas.singh1376@example.com ,SA,5055,03/04/2024,Silver,1008.07
+C00972,charlotte.russo972@example.com,Victoria,3078,19/07/2025,Standard,$542.81
+C02375,chloe.murphy2375@example.com,Victoria,3002,01/08/2023,Silver,$147.92
+C01762,hannah.singh1762@example.com,SA,5023,04/04/2025,Gold,$519.17
+C00363,olivia.wilson363@example.com, SA,5057,03/06/2026,Standard,16.52
+C00008,jack.murphy8@example.com,nsw,2005,15/10/2024,Standard,471.71
+C01598,zara.chen1598@example.com,WA,6019,25/12/2024,Standard,909.49
+C02353,zara.walker2353@example.com,TAS,7018,07/04/2026,Standard,$543.61
+C00357,hannah.mwangi357@example.com,WA,6041,04/09/2024,Gold,386.57
+C02105,lucas.harris2105@example.com,South Australia,5074,09/05/2025,Gold,1025.13
+C01039,oliver.smith1039@example.com,SA,5083,09/11/2025,Silver,$219.27
+C02106,ava.kelly2106@example.com,SA,5020,12/08/2024,Standard,$754.17
+C01272,mia.wang1272@example.com,nsw,2036,26/10/2024,Standard,165.77
+C00417,amina.chen417@example.com,NT,0846,09/10/2025,Standard,$607.68
+C00044,thomas.murphy44@example.com,Victoria,3084,14/05/2026,Standard,$333.35
+C01518,charlotte.lee1518@example.com,SA,5038,19/07/2025,Silver,$349.94
+C02178,wei.lee2178@example.com,NSW,2068,26/12/2025,Standard,$990.73
+C01654,kofi.walker1654@example.com,WA,6085,12/04/2024,Standard,1178.97
+C01903,mei.clarke1903@example.com,SA,5067,04/09/2025,Gold,"$1,369.21"
+C01966,mia.smith1966@example.com,nsw,2030,14/05/2026,Silver,984.32
+C00148,oliver.otieno148@example.com,SA,5050,01/04/2024,Standard,419.88
+C01529,kofi.russo1529@example.com,sa,5083,09/01/2025,Standard,104.36
+C01748,mia.lee1748@example.com,N.S.W.,2053,10/07/2023,Silver,256.96
+C00563,charlotte.rossi563@example.com,SA,5042,28/02/2024,Standard,962.83
+C01394,arjun.hughes1394@example.com,SA,5089,08/10/2025,Standard,348.01
+C01572,kofi.rossi1572@example.com, SA,5013,26/05/2025,Gold,484.41
+C01991,grace.smith1991@example.com,QLD,4030,19/03/2026,Gold,583.11
+C00716,amina.nguyen716@example.com,QLD,4049,27/05/2024,Silver,229.10
+C00130,james.walker130@example.com, SA,5051,06/12/2024,Standard,710.10
+C01288,chloe.singh1288@example.com,Vic,3083,21/06/2025,Silver,813.45
+C00862,mateo.lee862@example.com,NSW,2041,01/11/2023,Gold,$499.32
+C00929,leila.khan929@example.com,South Australia,5053,13/05/2025,Gold,388.62
+C01761,olivia.smith1761@example.com,nsw,2006,15/07/2025,Silver,495.12
+C01510,leila.hughes1510@example.com,SA,5018,19/07/2025,Gold,356.66
+C01832,william.patel1832@example.com, SA,5057,29/08/2023,Standard,90.94
+C02058,ryan.russo2058@example.com,Vic,3074,16/11/2023,Standard,856.18
+C01241,lucas.khan1241@example.com,WA,6012,28/08/2025,Silver,307.69
+C01637,olivia.taylor1637@example.com, SA,5011,27/04/2026,Standard,339.99
+C00641,ethan.patel641@example.com,NSW,2066,30/01/2025,Standard,637.13
+C00652,oliver.harris652@example.com,Victoria,3011,2025-05-05,Standard,404.67
+C01076,jack.singh1076@example.com,TAS,7029,19/12/2024,Standard,414.48
+C01599,priya.smith1599@example.com, SA,5009,27/02/2026,Standard,$156.44
+C00719,mateo.clarke719@example.com,QLD,4009,25/10/2023,Standard,$624.58
+C00342,chloe.russo342@example.com,WA,6010,18/05/2024,Standard,138.27
+C01179,amelia.murphy1179@example.com,Victoria,3019,08/09/2025,Standard,806.65
+C00359,liam.wang359@example.com,WA,6044,17/08/2024,Standard,$290.76
+C00562,oliver.otieno562@example.com,N.S.W.,2016,21/09/2024,Gold,199.04
+C00869,liam.otieno869@example.com,N.S.W.,2054,17/03/2026,Standard,206.34
+C00745,jack.harris745@example.com,nsw,2082,15/10/2025,Standard,221.26
+C02079,hannah.murphy2079@example.com,QLD,4086,03/10/2024,Standard,212.74
+C01649,thomas.murphy1649@example.com,SA,5086,07/01/2025,Silver,172.31
+C00142,grace.patel142@example.com,sa,5055,25/07/2025,Standard,$180.01
+C01837,sam.wilson1837@example.com,NSW,2011,13/10/2025,Silver,278.85
+C02083,wei.murphy2083@example.com,WA,6037,17/09/2025,Standard,$673.14
+C01625,sofia.martin1625@example.com, SA,5037,07/09/2023,Standard,496.70
+C02138,jack.nguyen2138@example.com,QLD,4080,04/10/2024,Standard,$204.60
+C01270,kofi.taylor1270@example.com,Vic,3065,15/04/2024,Standard,1760.58
+C01413, mateo.clarke1413@example.com ,N.S.W.,2005,01/08/2024,Gold,192.54
+C01597,ryan.hughes1597@example.com, SA,5078,20/10/2023,Standard,633.26
+C02227,isla.otieno2227@example.com,SA,5063,2025-05-14,Standard,$467.24
+C01413,mateo.clarke1413@example.com,N.S.W.,2005,01/08/2024,Gold,192.54
+C01390,oliver.murphy1390@example.com,NSW,2003,20/03/2026,Standard,$454.81
+C01420,sofia.brown1420@example.com,Vic,3015,22/03/2026,Silver,324.12
+C00659,lucas.evans659@example.com,nsw,2064,04/11/2025,Silver,650.25
+C02222,ryan.martin2222@example.com,WA,6023,02/07/2023,Standard,160.28
+C01123,mei.walker1123@example.com, SA,5002,09/07/2023,Standard,$546.06
+C01391,lucas.patel1391@example.com,South Australia,5062,20/09/2025,Silver,494.17
+C00604,chloe.harris604@example.com,sa,5001,24/10/2025,Standard,392.52
+C00428,noah.mwangi428@example.com,Victoria,3004,12/12/2023,Silver,184.94
+C01612,isla.clarke1612@example.com,ACT,2643,25/04/2024,Gold,$85.11
+C02355,william.martin2355@example.com,QLD,4050,06/07/2024,Silver,449.95
+C02020, oliver.rossi2020@example.com ,SA,5064,09/02/2026,Silver,$260.25
+C00747,zara.walker747@example.com,WA,6013,29/12/2024,Standard,369.02
+C00396,olivia.russo396@example.com,Vic,3023,02/03/2025,Standard,925.52
+C02009,mia.lee2009@example.com,SA,5004,04/11/2023,Standard,$775.13
+C00195,mateo.wang195@example.com,Vic,3037,12/05/2026,Standard,264.30
+C00029,thomas.chen29@example.com,NSW,2075,07/04/2025,Standard,341.62
+C00059,zara.lee59@example.com,TAS,7086,2026-03-29,Standard,497.80
+C00191,arjun.russo191@example.com,SA,5048,2023-11-12,Standard,$558.81
+C01913,chloe.evans1913@example.com, SA,5022,03/02/2024,Standard,$33.55
+C00111,amina.wang111@example.com,WA,6066,13/01/2026,Standard,$679.02
+C02240,james.taylor2240@example.com,SA,5020,17/03/2025,Silver,$359.91
+C01773,olivia.khan1773@example.com,TAS,7003,06/07/2023,Standard,701.75
+C02308,kofi.otieno2308@example.com,QLD,4080,17/01/2026,Standard,310.80
+C01975,sam.wilson1975@example.com,NT,0887,13/11/2024,Standard,295.89
+C01154,amina.young1154@example.com,NSW,2051,29/10/2024,Standard,349.87
+C01180,grace.murphy1180@example.com,N.S.W.,2079,02/05/2024,Standard,448.18
+C01030,ryan.taylor1030@example.com,nsw,2074,16/02/2026,Standard,479.62
+C01184,chloe.mwangi1184@example.com,sa,5048,11/09/2024,Standard,1264.75
+C00415,jack.singh415@example.com, SA,5061,27/09/2023,Standard,556.69
+C01919,grace.taylor1919@example.com, SA,5043,25/03/2024,Standard,$456.47
+C00037,mateo.singh37@example.com,WA,6054,29/12/2023,Standard,288.22
+C01775,leila.evans1775@example.com,WA,6024,04/01/2024,Standard,61.47
+C01567,william.hughes1567@example.com,Vic,3002,02/03/2024,Standard,44.54
+C01192,oliver.kelly1192@example.com, SA,5081,21/06/2024,Standard,$391.52
+C01954,liam.clarke1954@example.com,SA,5051,17/09/2024,Standard,253.01
+C01766,liam.mwangi1766@example.com,TAS,7019,12/02/2025,Standard,296.95
+C00808,OLIVER.KELLY808@EXAMPLE.COM,SA,5083,11/03/2026,Standard,234.25
+C00201,olivia.singh201@example.com,nsw,2054,18/10/2023,Gold,773.18
+C01514,liam.otieno1514@example.com,NSW,2085,30/01/2026,Standard,77.97
+C01532,thomas.brown1532@example.com,nsw,2015,22/11/2025,Standard,"$1,143.30"
+C00547,priya.harris547@example.com,nsw,2028,17/06/2024,Gold,$724.64
+C00485,wei.wilson485@example.com,VIC,3018,15/12/2023,Standard,1353.25
+C01035,mei.rossi1035@example.com,Victoria,3069,31/03/2025,Standard,296.43
+C02262,grace.chen2262@example.com,QLD,4047,2023-12-23,Standard,896.08
+C01534,james.evans1534@example.com,South Australia,5027,2023-11-09,Standard,$339.95
+C01229,jack.otieno1229@example.com,South Australia,5040,10/10/2025,Silver,653.69
+C01235,kofi.young1235@example.com,South Australia,5000,15/11/2025,Standard,812.79
+C00241,oliver.kelly241@example.com,NSW,2061,29/06/2025,Standard,493.99
+C01406,mia.khan1406@example.com,QLD,4082,04/07/2025,Standard,602.14
+C00027,isla.smith27@example.com,SA,5034,2024-01-29,Standard,591.83
+C01293,ethan.khan1293@example.com,NSW,2009,21/07/2023,Standard,419.58
+C01893, noah.walker1893@example.com ,SA,5070,26/03/2026,Silver,216.73
+C00010,zara.mwangi10@example.com,SA,5080,14/04/2026,Standard,270.00
+C00242,thomas.brown242@example.com,Victoria,3050,29/11/2023,Standard,613.49
+C01894,mateo.young1894@example.com,NT,0836,09/12/2023,Standard,$153.96
+C02320,lucas.khan2320@example.com,QLD,4087,09/02/2024,Silver,613.62
+C00152,oliver.singh152@example.com,SA,5089,10/03/2025,Standard,368.75
+C01781,hannah.chen1781@example.com,Vic,3087,14/10/2025,Standard,572.22
+C00856,zara.kelly856@example.com,sa,5034,20/09/2023,Standard,564.06
+C01722,oliver.wilson1722@example.com,NSW,2021,17/10/2025,Standard,$436.89
+C01515,arjun.martin1515@example.com,sa,5049,23/02/2024,Standard,1244.88
+C01666,lucas.taylor1666@example.com,TAS,7010,06/05/2025,Standard,$627.20
+C02015,kofi.smith2015@example.com, SA,5063,14/09/2025,Standard,70.29
+C02163,liam.taylor2163@example.com,nsw,2004,14/04/2024,Gold,1118.87
+C02242,oliver.kelly2242@example.com,WA,6061,14/02/2026,Silver,326.35
+C00906,noah.evans906@example.com,TAS,7058,16/01/2024,Silver,$92.71
+C00218,isla.hughes218@example.com,N.S.W.,2057,31/01/2024,Gold,291.94
+C02117,arjun.patel2117@example.com,NSW,2044,08/05/2026,Gold,1121.69
+C01261,grace.walker1261@example.com,QLD,4037,03/09/2024,Standard,84.29
+C00373,chloe.taylor373@example.com,QLD,4053,01/09/2024,Standard,$185.85
+C00468,ryan.young468@example.com,SA,5074,28/07/2024,Silver,$230.40
+C01370,leila.martin1370@example.com,SA,5056,08/09/2025,Silver,105.98
+C01494,ethan.russo1494@example.com,Victoria,3072,08/04/2026,Standard,$394.24
+C01861,thomas.chen1861@example.com, SA,5082,07/07/2025,Standard,1800.44
+C00376,isla.wilson376@example.com,NSW,2074,09/10/2025,Gold,368.90
+C02234,noah.wilson2234@example.com,nsw,2049,26/12/2023,Gold,263.23
+C00095,james.singh95@example.com,NSW,2074,2023-08-21,Standard,406.68
+C00758,isla.wang758@example.com,ACT,2688,13/09/2024,Silver,753.69
+C01745,ava.chen1745@example.com,TAS,7039,17/05/2024,Silver,$368.40
+C02300,isla.patel2300@example.com,QLD,4019,15/04/2024,Gold,$156.07
+C00893,jack.young893@example.com,SA,5082,02/07/2025,Gold,326.75
+C01354,wei.kelly1354@example.com,South Australia,5039,09/03/2024,Silver,$494.11
+C01435,ryan.harris1435@example.com,South Australia,5047,08/05/2025,Gold,"$1,046.37"
+C02304,lucas.taylor2304@example.com,SA,5068,02/01/2026,Standard,$399.16
+C02051,lucas.smith2051@example.com,WA,6066,15/09/2025,Silver,99.33
+C02150,amina.rossi2150@example.com,WA,6062,09/11/2025,Silver,$414.15
+C00597,lucas.brown597@example.com,N.S.W.,2009,2023-10-18,Silver,$327.79
+C01058,amina.walker1058@example.com,Vic,3083,27/09/2024,Standard,$540.57
+C00708,priya.wang708@example.com,WA,6052,28/01/2026,Standard,784.43
+C00377,chloe.martin377@example.com,TAS,7057,09/02/2024,Standard,$359.83
+C01019,leila.singh1019@example.com,South Australia,5087,20/01/2026,Silver,320.74
+C02107,mia.wang2107@example.com,VIC,3019,26/04/2024,Standard,$727.28
+C01615,amelia.mwangi1615@example.com,VIC,3049,04/03/2025,Standard,$735.34
+C00215,amelia.patel215@example.com,VIC,3034,28/09/2023,Standard,400.61
+C01112,mei.otieno1112@example.com,QLD,4052,2025-07-05,Standard,822.58
+C01302,hannah.lee1302@example.com,South Australia,5051,26/12/2023,Silver,$632.25
+C00260,mateo.chen260@example.com,sa,5052,17/10/2023,Standard,1388.41
+C01418,wei.kelly1418@example.com,WA,6055,27/01/2025,Standard,$147.53
+C00728,leila.harris728@example.com,NT,0841,2024-02-13,Standard,$431.37
+C01314,ryan.evans1314@example.com,Vic,3060,27/01/2024,Standard,"$1,070.19"
+C00159,william.kelly159@example.com,SA,5042,25/01/2025,Silver,426.99
+C00341,priya.young341@example.com,TAS,7014,2025-04-07,Silver,1179.62
+C02315,charlotte.otieno2315@example.com,South Australia,5050,20/12/2024,Standard,$207.99
+C01133,ava.murphy1133@example.com,VIC,3054,23/06/2024,Standard,"$1,266.11"
+C00035,liam.kelly35@example.com,South Australia,5057,10/07/2024,Standard,$101.04
+C00464,chloe.chen464@example.com,QLD,4012,07/02/2026,Standard,524.14
+C00013,sofia.lee13@example.com,WA,6009,22/11/2025,Standard,"$1,281.35"
+C01769,chloe.singh1769@example.com,nsw,2032,12/04/2025,Standard,1670.79
+C01676,wei.khan1676@example.com,sa,5052,12/07/2025,Standard,269.32
+C01529,KOFI.RUSSO1529@EXAMPLE.COM,sa,5083,09/01/2025,Standard,104.36
+C01295,ARJUN.TAYLOR1295@EXAMPLE.COM,WA,6014,20/08/2024,Silver,$451.87
+C01839,liam.smith1839@example.com,SA,5059,13/09/2024,Silver,211.64
+C01583,amina.young1583@example.com,South Australia,5041,05/02/2025,Standard,487.46
+C01414,ethan.khan1414@example.com,QLD,4045,10/10/2023,Standard,$104.82
+C01591,william.mwangi1591@example.com,sa,5021,05/08/2025,Standard,341.71
+C02301,zara.clarke2301@example.com,NSW,2054,31/07/2023,Silver,1289.82
+C01227,hannah.wang1227@example.com,nsw,2047,14/12/2024,Standard,478.55
+C00263,lucas.mwangi263@example.com,nsw,2057,13/03/2024,Standard,987.67
+C02136,chloe.wilson2136@example.com,WA,6036,20/12/2023,Silver,$508.46
+C00205,amelia.chen205@example.com,SA,5058,01/02/2026,Standard,677.05
+C00052,jack.harris52@example.com,QLD,4028,26/09/2023,Standard,709.76
+C00620,mia.nguyen620@example.com,TAS,7084,11/05/2026,Standard,754.19
+C00790,ethan.patel790@example.com,Vic,3052,2024-12-31,Silver,642.72
+C02069,mateo.rossi2069@example.com,SA,5010,17/05/2024,Standard,177.11
+C00469,chloe.mwangi469@example.com,N.S.W.,2020,02/09/2025,Silver,$329.67
+C02317,mateo.taylor2317@example.com,QLD,4045,23/12/2023,Standard,$501.86
+C01733,sofia.rossi1733@example.com,SA,5041,03/12/2025,Standard,861.80
+C00416,wei.patel416@example.com,nsw,2073,23/04/2025,Standard,381.22
+C00978,olivia.evans978@example.com,N.S.W.,2084,25/10/2024,Silver,641.97
+C00100,lucas.wilson100@example.com,ACT,2659,07/11/2023,Standard,618.61
+C01210,kofi.martin1210@example.com,nsw,2076,2026-04-09,Standard,$621.24
+C01121,mateo.evans1121@example.com,SA,5074,16/04/2026,Silver,521.86
+C01679,amina.rossi1679@example.com,South Australia,5061,11/11/2023,Silver,275.59
+C02173,amina.brown2173@example.com,VIC,3012,15/05/2026,Standard,569.83
+C01662,ryan.mwangi1662@example.com,nsw,2089,13/11/2025,Silver,554.40
+C02198,james.mwangi2198@example.com,QLD,4079,25/03/2026,Silver,154.68
+C00001,thomas.clarke1@example.com,Victoria,3008,2025-03-08,Silver,$753.56
+C01168,sofia.otieno1168@example.com,N.S.W.,2087,08/02/2024,Standard,$466.77
+C01345,liam.wilson1345@example.com,NSW,2072,14/08/2024,Silver,$473.87
+C01689,sofia.taylor1689@example.com, SA,5039,12/10/2025,Standard,446.96
+C01459,thomas.harris1459@example.com,South Australia,5063,10/01/2024,Standard,124.15
+C00540,isla.walker540@example.com,WA,6037,01/03/2024,Silver,"$1,666.06"
+C00143,leila.walker143@example.com,WA,6063,28/01/2024,Silver,$290.06
+C01137,zara.rossi1137@example.com,NSW,2032,03/12/2024,Standard,$241.08
+C01673,jack.young1673@example.com,sa,5074,02/02/2024,Standard,296.66
+C00466,oliver.singh466@example.com,South Australia,5086,27/09/2025,Standard,689.45
+C01897,amelia.lee1897@example.com,N.S.W.,2053,29/07/2025,Standard,360.70
+C00640,mateo.walker640@example.com,sa,5040,27/02/2024,Gold,217.24
+C01937,wei.kelly1937@example.com,TAS,7074,25/01/2024,Standard,756.47
+C02344,hannah.hughes2344@example.com,QLD,4046,19/03/2026,Standard,$142.40
+C02255,jack.clarke2255@example.com,TAS,7073,04/05/2024,Silver,$608.38
+C02046,hannah.rossi2046@example.com, SA,5055,27/07/2023,Silver,126.78
+C01239,olivia.young1239@example.com,Vic,3077,2025-06-27,Standard,$220.63
+C01209,thomas.evans1209@example.com, SA,5045,08/07/2024,Standard,1225.94
+C01835,grace.rossi1835@example.com,QLD,4003,23/03/2024,Silver,$546.75
+C01538,lucas.chen1538@example.com,South Australia,5045,14/10/2025,Standard,614.07
+C00770,oliver.smith770@example.com,WA,6065,04/02/2025,Silver,$632.43
+C00706,priya.rossi706@example.com,SA,5005,07/10/2024,Silver,77.86
+C02076,ethan.mwangi2076@example.com,Victoria,3052,18/12/2023,Standard,2077.16
+C00098,hannah.otieno98@example.com, SA,5018,21/06/2024,Standard,1407.24
+C01376,lucas.singh1376@example.com,SA,5055,03/04/2024,Silver,1008.07
+C01127,grace.young1127@example.com,QLD,4040,01/03/2025,Gold,71.43
+C00442,oliver.martin442@example.com,TAS,7025,24/11/2025,Standard,$288.22
+C01297,kofi.smith1297@example.com,QLD,4051,07/05/2025,Silver,635.24
+C00548,leila.clarke548@example.com,South Australia,5044,09/07/2024,Standard,491.11
+C01206,james.hughes1206@example.com,N.S.W.,2083,08/01/2026,Standard,370.43
+C00891,charlotte.khan891@example.com,VIC,3003,21/06/2025,Standard,"$1,010.12"
+C01893,noah.walker1893@example.com,SA,5070,26/03/2026,Silver,216.73
+C00021,james.harris21@example.com,South Australia,5052,2024-04-17,Standard,285.32
+C02066,chloe.otieno2066@example.com,WA,6036,06/05/2024,Standard,$215.33
+C02333,sofia.hughes2333@example.com,N.S.W.,2071,21/05/2024,Standard,1028.73
+C02148,priya.wang2148@example.com,sa,5056,15/12/2023,Standard,757.29
+C02382,jack.otieno2382@example.com,South Australia,5083,08/06/2026,Silver,$727.51
+C00384,grace.nguyen384@example.com,WA,6062,2023-07-22,Silver,654.97
+C01152,ethan.brown1152@example.com,QLD,4066,28/02/2024,Standard,47.58
+C00717,charlotte.harris717@example.com,Victoria,3077,2023-07-22,Standard,724.28
+C01305,ryan.walker1305@example.com,Vic,3036,20/11/2023,Silver,"$1,637.22"
+C01304,hannah.evans1304@example.com,TAS,7018,18/05/2024,Standard,173.57
+C01543,zara.murphy1543@example.com,VIC,3026,08/04/2025,Silver,596.16
+C01139,liam.chen1139@example.com,SA,5085,13/11/2024,Silver,338.63
+C02398,sofia.russo2398@example.com,South Australia,5000,26/04/2025,Silver,189.87
+C01708,chloe.russo1708@example.com,Vic,3029,2023-08-04,Silver,$766.36
+C00857,ava.smith857@example.com,sa,5057,03/03/2024,Standard,698.87
+C00271,mei.hughes271@example.com,SA,5009,19/04/2024,Standard,333.34
+C00846,mateo.wilson846@example.com,nsw,2017,06/11/2024,Silver,425.93
+C00611,chloe.young611@example.com,N.S.W.,2063,16/07/2025,Silver,728.75
+C00569,liam.singh569@example.com,WA,6007,06/12/2025,Standard,$757.05
+C00475,amina.young475@example.com,South Australia,5057,07/08/2025,Standard,$177.49
+C00523,leila.chen523@example.com,SA,5054,05/03/2024,Gold,235.06
+C01914,olivia.russo1914@example.com,QLD,4082,06/03/2024,Gold,679.85
+C01078,mateo.rossi1078@example.com,TAS,7059,22/01/2025,Silver,$139.24
+C00375,chloe.harris375@example.com,SA,5041,25/09/2023,Standard,$290.98
+C02282,zara.otieno2282@example.com, SA,5011,08/12/2025,Standard,$416.87
+C00047,william.hughes47@example.com,South Australia,5028,13/06/2026,Silver,608.81
+C01023,hannah.murphy1023@example.com,sa,5016,09/08/2023,Silver,$121.35
+C01107,oliver.otieno1107@example.com,QLD,4062,05/01/2024,Standard,655.82
+C00514,zara.russo514@example.com,QLD,4055,13/11/2024,Gold,338.92
+C00842,ryan.mwangi842@example.com,QLD,4051,18/09/2025,Standard,348.74
+C01610,grace.walker1610@example.com,NSW,2039,04/04/2024,Standard,788.82
+C01990,mei.hughes1990@example.com,Vic,3000,26/12/2025,Standard,$546.18
+C00427,jack.otieno427@example.com,N.S.W.,2023,11/09/2025,Standard,870.81
+C01600,arjun.brown1600@example.com, SA,5038,2023-10-24,Standard,$408.95
+C01760,ryan.wilson1760@example.com,Vic,3066,06/12/2025,Silver,$102.29
+C00807,noah.kelly807@example.com,Vic,3089,04/07/2025,Standard,321.93
+C00644,sam.martin644@example.com,sa,5027,16/01/2024,Standard,448.55
+C00268,kofi.murphy268@example.com, SA,5038,23/11/2023,Silver,364.28
+C01544,mei.hughes1544@example.com,NSW,2038,16/12/2024,Standard,$370.87
+C00692,mia.khan692@example.com,QLD,4064,03/08/2025,Gold,210.12
+C00465,olivia.chen465@example.com,NSW,2058,11/05/2026,Standard,$398.29
+C02037,isla.kelly2037@example.com,South Australia,5032,05/08/2025,Standard,$199.35
+C02052,grace.kelly2052@example.com,VIC,3063,21/01/2024,Standard,334.41
+C02053,mateo.taylor2053@example.com,SA,5009,28/02/2024,Silver,285.76
+C02041,chloe.khan2041@example.com,Vic,3028,14/07/2024,Standard,198.20
+C01126,hannah.kelly1126@example.com,South Australia,5048,01/09/2023,Standard,158.26
+C01579,ava.smith1579@example.com,N.S.W.,2044,18/11/2025,Standard,416.57
+C01643,hannah.nguyen1643@example.com,ACT,2657,16/09/2025,Gold,600.29
+C00988,charlotte.martin988@example.com,WA,6087,27/05/2024,Silver,$222.85
+C01536,priya.wang1536@example.com,WA,6008,04/03/2026,Silver,$124.64
+C00865,leila.clarke865@example.com,South Australia,5053,03/08/2023,Gold,99.87
+C00524,mateo.young524@example.com,sa,5016,01/06/2026,Standard,282.62
+C01962,thomas.chen1962@example.com,SA,5027,01/04/2026,Standard,$205.95
+C01605,liam.young1605@example.com,SA,5082,24/09/2025,Silver,$824.23
+C02273,charlotte.murphy2273@example.com,NSW,2014,15/03/2026,Silver,$473.70
+C01776,grace.mwangi1776@example.com,QLD,4030,26/12/2024,Standard,645.75
+C01627,james.smith1627@example.com,QLD,4074,21/10/2023,Standard,317.10
+C01426,leila.singh1426@example.com,SA,5009,17/05/2026,Silver,214.47
+C01431,mia.otieno1431@example.com,nsw,2021,24/10/2024,Standard,$98.70
+C00025,kofi.murphy25@example.com,TAS,7077,18/12/2024,Silver,141.32
+C00928,lucas.chen928@example.com, SA,5053,28/02/2026,Standard,$283.74
+C01325,ava.nguyen1325@example.com,sa,5071,16/11/2025,Standard,$732.61
+C00207,mei.singh207@example.com,SA,5000,26/01/2025,Standard,651.09
+C02012,thomas.clarke2012@example.com, SA,5081,01/01/2026,Standard,$82.28
+C00638,oliver.brown638@example.com,WA,6003,04/11/2023,Silver,$403.13
+C01641,ryan.singh1641@example.com,TAS,7020,08/04/2025,Standard,102.84
+C00515,charlotte.khan515@example.com,N.S.W.,2016,24/01/2025,Standard,390.92
+C00766,grace.smith766@example.com,sa,5000,24/07/2025,Standard,571.81
+C00408,wei.brown408@example.com,Vic,3042,31/05/2025,Gold,$389.75
+C01984,william.patel1984@example.com,sa,5062,2023-07-19,Standard,176.48
+C01369,chloe.wilson1369@example.com,QLD,4086,06/10/2023,Silver,1218.81
+C00740,zara.evans740@example.com,Vic,3045,06/12/2024,Standard,102.33
+C01097,priya.walker1097@example.com,QLD,4082,29/08/2023,Standard,809.48
+C00639,amina.russo639@example.com,QLD,4013,26/02/2024,Standard,44.18
+C00399,hannah.russo399@example.com,N.S.W.,2003,22/07/2023,Silver,196.64
+C00670,thomas.wilson670@example.com,Victoria,3067,2025-06-09,Standard,352.52
+C00387,william.patel387@example.com,nsw,2037,12/11/2023,Standard,259.80
+C01115,amelia.murphy1115@example.com, SA,5039,28/04/2024,Silver,$677.10
+C01496,chloe.walker1496@example.com,Vic,3035,26/02/2024,Standard,1357.63
+C01052,hannah.wang1052@example.com,NSW,2081,19/11/2023,Silver,469.68
+C00489,thomas.wilson489@example.com,SA,5056,2025-02-03,Standard,167.55
+C01951,amina.mwangi1951@example.com,VIC,3023,25/10/2023,Standard,207.83
+C00055,arjun.russo55@example.com,SA,5032,07/04/2025,Standard,570.50
+C00326,ryan.hughes326@example.com,ACT,2645,21/04/2026,Standard,$611.58
+C02036,ava.smith2036@example.com,nsw,2067,02/10/2025,Silver,525.64
+C02311,sofia.mwangi2311@example.com,nsw,2030,23/01/2024,Silver,1109.35
+C01968,oliver.mwangi1968@example.com,Vic,3011,21/11/2024,Standard,181.93
+C00424,mei.martin424@example.com,South Australia,5024,07/05/2026,Standard,263.34
+C01576,ava.clarke1576@example.com, SA,5048,26/12/2023,Silver,$482.02
+C00451,jack.brown451@example.com,NSW,2068,20/03/2026,Standard,$466.98
+C02221,amina.taylor2221@example.com,Victoria,3015,15/02/2026,Standard,$161.74
+C02142,oliver.young2142@example.com,WA,6088,22/03/2026,Gold,$501.14
+C02166,oliver.martin2166@example.com,SA,5060,05/03/2024,Standard,765.64
+C01380,liam.harris1380@example.com,SA,5022,2025-12-18,Standard,1729.62
+C00401,mei.otieno401@example.com,Vic,3031,06/05/2024,Silver,119.46
+C00457,william.hughes457@example.com,WA,6045,11/04/2026,Silver,$434.49
+C00900,james.chen900@example.com,Victoria,3059,14/08/2024,Standard,70.54
+C00072,isla.chen72@example.com,nsw,2070,02/08/2023,Silver,274.53
+C00187,ethan.patel187@example.com,N.S.W.,2050,21/04/2024,Standard,$528.39
+C00550,kofi.patel550@example.com,SA,5075,2025-03-02,Silver,245.60
+C01908,lucas.martin1908@example.com,Victoria,3069,08/10/2025,Silver,608.43
+C01698,noah.smith1698@example.com,SA,5031,13/01/2024,Standard,$248.75
+C00749,amina.murphy749@example.com,sa,5059,18/10/2025,Standard,865.36
+C00061,jack.lee61@example.com,N.S.W.,2019,03/06/2026,Standard,251.38
+C02078,kofi.rossi2078@example.com,QLD,4073,12/06/2025,Standard,638.77
+C02163, liam.taylor2163@example.com ,nsw,2004,14/04/2024,Gold,1118.87
+C01972,mateo.smith1972@example.com,SA,5039,26/03/2026,Standard,$276.02
+C01295,arjun.taylor1295@example.com,WA,6014,20/08/2024,Silver,$451.87
+C02372,ava.evans2372@example.com,QLD,4033,12/05/2024,Silver,312.14
+C01798,sofia.kelly1798@example.com,NSW,2059,10/03/2026,Silver,$667.77
+C00682,grace.clarke682@example.com,nsw,2058,11/12/2024,Standard,74.46
+C02055,amelia.kelly2055@example.com,VIC,3085,18/03/2024,Standard,244.08
+C01874,thomas.singh1874@example.com, SA,5035,29/06/2024,Standard,285.85
+C01321,oliver.nguyen1321@example.com, SA,5085,17/04/2024,Gold,1042.03
+C01870,ryan.singh1870@example.com,sa,5073,2024-02-05,Gold,321.62
+C01508,ava.evans1508@example.com,VIC,3007,26/08/2023,Standard,695.04
+C00319,mateo.murphy319@example.com,Vic,3033,01/02/2025,Silver,302.16
+C01449,leila.otieno1449@example.com,Vic,3040,23/06/2025,Silver,45.41
+C02287,liam.rossi2287@example.com, SA,5088,25/08/2023,Standard,280.26
+C00197,olivia.clarke197@example.com,TAS,7030,2023-10-31,Standard,701.94
+C00329,lucas.wang329@example.com,QLD,4043,06/05/2026,Standard,371.04
+C01316,lucas.khan1316@example.com,SA,5000,04/03/2024,Standard,503.60
+C00397,wei.wang397@example.com, SA,5000,11/09/2024,Silver,892.12
+C01675,james.martin1675@example.com,Vic,3018,12/07/2024,Standard,798.93
+C00279,isla.patel279@example.com,nsw,2074,13/10/2024,Standard,424.86
+C01800,oliver.brown1800@example.com,sa,5023,05/05/2026,Standard,234.55
+C02361,noah.russo2361@example.com,QLD,4020,13/11/2023,Standard,302.93
+C00621,sofia.lee621@example.com,sa,5057,14/02/2025,Standard,429.13
+C02167,wei.lee2167@example.com,NSW,2052,03/05/2024,Standard,1175.81
+C00180,ava.russo180@example.com, SA,5011,22/06/2025,Silver,272.82
+C01029,ethan.hughes1029@example.com,Vic,3085,02/09/2024,Gold,1815.05
+C01776,GRACE.MWANGI1776@EXAMPLE.COM,QLD,4030,26/12/2024,Standard,645.75

@@ -1,0 +1,142 @@
+AI FOR ANALYSTS: STARTER PROMPT LIBRARY
+From the book by Mathew Kariuki. Replace the parts in [square brackets].
+==================================================================
+
+CONTEXT BLOCK FOR A DATABASE
+----------------------------
+
+Database: [SQLite / PostgreSQL 16 / SQL Server 2022 / BigQuery].
+[Business name], [what the data covers], currency [AUD].
+
+[table](column TYPE [format or allowed values], ...)
+  -- [grain: one row per ...]
+[repeat for each table]
+
+Joins: [table.key = table.key; note any two-column joins]
+
+Rules:
+- [Revenue = ...]
+- [Exclude ... unless asked]
+- [Definitions of any KPI you'll ask about]
+
+SQL rules:
+- Use only [dialect] functions.
+- Filter dates with half-open ranges (>= start, < day after end).
+- Use NOT EXISTS, not NOT IN, for anti-joins.
+- Multiply by 1.0 before dividing integers.
+- Aggregate one-to-many tables before joining them.
+- Conditions on the right table of a LEFT JOIN go in ON.
+- Use ROW_NUMBER or RANK for top N per group; say how to
+  handle ties.
+- Match text values exactly as listed, including capitals.
+- Before answering, check each join for duplicated rows.
+- List your assumptions after the query.
+
+WRITING A QUERY
+---------------
+
+[Context block]
+
+Question: [precise question], for [time period], one row per
+[grain], columns [list], sorted by [column].
+
+WRITING PANDAS CLEANING CODE
+----------------------------
+
+Write pandas [version] code to clean a CSV with these columns:
+[column: type and meaning, for each]
+
+Invented example rows showing the problems in the real file:
+[3 to 6 rows]
+
+Known problems: [day-first dates / thousands separators /
+inconsistent labels / leading zeros / near-duplicate keys].
+
+Requirements:
+- Read [ID / postcode / phone] columns as text.
+- Parse dates with an explicit format.
+- Don't use errors="coerce" without counting what it coerced.
+- Print a count of rows removed at each step.
+
+WRITING CHECKS FOR CLEANED DATA
+-------------------------------
+
+Write pandas assert statements that check a cleaned DataFrame
+meets these rules: [no missing values in ..., dates between ...
+and ..., values in {...}, unique ..., format ...]. Each assert
+needs a short message. Don't clean anything; only check.
+
+CLASSIFYING TEXT
+----------------
+
+Classify each [comment / ticket] into exactly one category.
+
+Categories:
+- [Name]: [one-sentence definition, including what's excluded]
+[repeat]
+- Other: anything else, including blank or "n/a".
+
+If several categories apply, choose [rule].
+
+Return one JSON object per line and nothing else:
+{"id": "...", "category": "..."}
+
+Examples:
+"[example]" -> [category]
+"[tricky example]" -> [category]
+
+Items:
+[id]: [text]
+
+EXPLAINING CODE
+---------------
+
+Explain what this [SQL / Python / Excel formula] does, step by
+step, in plain English for an analyst. Then list (1) anything
+that looks like a deliberate business rule and (2) anything that
+might be a bug or an unintended edge case.
+
+[code]
+
+TRANSLATING CODE
+----------------
+
+Translate this [SQL] into [pandas], preserving the behaviour
+exactly: join types, NULL handling, filters and sort order. After
+the code, list any place where the two could give different
+results.
+
+[code]
+
+ANALYSIS PLAN
+-------------
+
+[Background in 2-3 sentences. What the data contains.]
+
+Question from [stakeholder]: "[question]"
+
+Suggest an analysis plan in 5 steps or fewer. For each step, say
+what it would tell us. Don't calculate anything.
+
+SCEPTICAL REVIEWER
+------------------
+
+Review this [query / analysis plan / report] as a sceptical
+senior analyst. [Schema and rules if code.] List every way it
+could be wrong or misleading, and for each, how I could test
+for it. Don't rewrite it.
+
+DRAFTING A SUMMARY
+------------------
+
+Write a short [update / email] for [audience], who read it
+[on their phones / in a board pack].
+
+Data: [checked summary table, with definitions]
+
+Rules:
+- Use only numbers in the table or calculated directly from it.
+  Percentage changes to 1 decimal place.
+- Do not suggest causes. If something needs explaining, say it
+  needs investigating.
+- [N] words or fewer. Lead with the most important change.

@@ -1,0 +1,15 @@
+SQL rules (add these to any context block):
+- Use only SQLite functions. (Change to your database and version.)
+- Filter dates and timestamps with half-open ranges:
+  >= start AND < the day after the end. Never BETWEEN on timestamps.
+- Use NOT EXISTS, not NOT IN, for anti-joins (NULLs break NOT IN).
+- Multiply by 1.0 (or 100.0) before dividing integers.
+- Aggregate one-to-many tables (such as returns) before joining them.
+- Conditions on the right-hand table of a LEFT JOIN go in the ON
+  clause, not the WHERE clause.
+- Use a window function (ROW_NUMBER or RANK) for top N per group,
+  and say how ties should be handled.
+- Match text values exactly as listed, including capitals.
+- Before giving the final query, check each join: could it match
+  more than one row on the right-hand side? If so, aggregate first.
+- List your assumptions after the query.

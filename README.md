@@ -58,7 +58,8 @@ Tested with Python 3.13, pandas 3.0 and SQLite 3.45.
 
 ## Get the book
 
-Paperback and Kindle editions are on Amazon.
+- **Paperback:** [Amazon.com](https://www.amazon.com/dp/B0HT7SC2N8) · [Amazon.com.au](https://www.amazon.com.au/dp/B0HT7SC2N8)
+- **Kindle:** [Amazon.com](https://www.amazon.com/dp/B0H3R847L6) · [Amazon.com.au](https://www.amazon.com.au/dp/B0H3R847L6)
 
 ## About
 
